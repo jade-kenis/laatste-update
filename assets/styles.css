@@ -1,0 +1,79 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+
+body{
+    background-color: rgb(227, 228, 238);
+    color: #000027;
+    height:auto;
+    min-height:100vh;
+    font-family: 'Roboto';
+}
+
+header{
+    background-color: rgb(65, 53, 96);
+    font-family: 'https://www.dafont.com/magilio.font';
+
+}
+
+pre{
+    overflow: hidden;
+    font-size: .75em;
+}
+
+a{
+    font-weight: bold;
+}
+a:hover {
+    background-color: #161717;
+    color: #ffffff;
+}
+
+/* Container styling */
+.container {
+    font-family: 'Roboto';
+    max-width: 85vw;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.title {
+    font-family: 'Montserrat';
+    font-size: 1em;
+    font-weight: bold;
+    text-transform: capitalize;
+    margin-top: 2em;
+}
+
+
+h1 {
+    font-family: 'Montserrat';
+}
+h2 {
+    font-family: 'Montserrat';
+}
+h3 {
+    font-family: 'Montserrat';
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+ul {
+    list-style-type: disc;
+}
+
+ul ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+ul ul ul {
+    list-style-type: circle;
+    padding-left: 40px;
+}
+
+button {
+    padding-right: 50px;
+}
+

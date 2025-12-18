@@ -1,0 +1,17 @@
+p{
+    margin-top: 1em;
+    color:grey;
+}
+h1{ 
+    font-size: 2em;
+    font-weight:900;
+}
+h2{ 
+    font-size: 1em;
+    font-weight: bold;
+    opacity: .5; 
+}
+
+u{
+    color:blue;
+}
